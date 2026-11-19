@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <a href="https://github.com/Parth170606">
@@ -281,6 +280,7 @@ The repository is included as a featured project. Its specific model provider, m
 
 <img src="https://skillicons.dev/icons?i=pytorch,git,github,vscode,docker&theme=light" alt="PyTorch, Git, GitHub, VS Code and Docker"/>
 
+
 <br/>
 
 `Transformers` · `PEFT / LoRA` · `FastAPI` · `Socket.IO` · `Neon` · `Render` · `Vercel` · `Google Colab`
@@ -290,6 +290,31 @@ The repository is included as a featured project. Its specific model provider, m
 <sub>These technologies reflect a mix of project implementation and active exploration; they are not all used in every project.</sub>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
+
+## GitHub activity
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=Parth170606&theme=default&background=F5EFE6&ring=CC692C&fire=CC692C&currStreakNum=564532&sideNums=564532&currStreakLabel=CC692C&sideLabels=564532&dates=7A6652&stroke=FAD9A0&border_radius=12&hide_border=false" alt="GitHub streak" width="100%"/>
+
+<br/><br/>
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<img src="https://github-readme-stats.vercel.app/api?username=Parth170606&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&card_width=467&line_height=20&bg_color=F5EFE6&title_color=CC692C&text_color=564532&icon_color=CC692C&ring_color=CC692C" alt="GitHub stats" width="100%"/>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Parth170606&layout=compact&hide_border=true&langs_count=6&card_width=467&bg_color=F5EFE6&title_color=CC692C&text_color=564532" alt="Top languages" width="100%"/>
+</td>
+</tr>
+</table>
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Parth170606&bg_color=F5EFE6&color=564532&line=CC692C&point=30251D&area=true&area_color=CC692C&hide_border=true" alt="Contribution activity graph" width="100%"/>
+
+</div>
 
 ## How I approach a build
 
