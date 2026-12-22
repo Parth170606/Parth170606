@@ -120,32 +120,32 @@ A Python-powered personal AI assistant using Qwen3 1.7B through Ollama, featurin
 <tr>
 <td width="50%" valign="top">
 
-<img src="assets/projects/unwind-ai-llm.svg" width="100%" alt="Unwind AI LLM project artwork"/>
+<img src="assets/projects/unwind-ofa.svg" width="100%" alt="Unwind OFA project artwork"/>
 
-### 03 — Unwind AI / LLM
+### 03 — Unwind OFA
 
-**An experiment in adapting a language model for supportive conversation.**
+**A password manager and passkey-first sign-in for Unwind apps.** *(In development)*
 
-Exploring parameter-efficient fine-tuning and model-serving workflows with a Qwen3-1.7B base model.
+One For Auth. One For All. A shared identity layer for the Unwind ecosystem, with passwordless sign-in, account protection and an encrypted password vault being built on top.
 
-`Python` `PyTorch` `Transformers` `PEFT` `LoRA` `FastAPI`
+`Next.js` `TypeScript` `Express` `WebAuthn` `Supabase`
 
-[Source code](https://github.com/Parth170606/unwind-ai-llm)
+[Source code](https://github.com/Project-Unwind/Unwind-OFA)
 
 </td>
 <td width="50%" valign="top">
 
-<img src="assets/projects/expense-tracker.svg" width="100%" alt="Expense Tracker API artwork"/>
+<img src="assets/projects/unwind-brandguard.svg" width="100%" alt="Unwind BrandGuard project artwork"/>
 
-### 04 — Expense Tracker API
+### 04 — Unwind BrandGuard
 
-**A backend-focused personal finance service.**
+🏆 **National Finalist, ranked 15th, CodeNova India 2026**
 
-A REST API for managing income, expenses, budgets and user-specific financial records, built around a structured Java backend.
+**AI-assisted brand compliance review.** Teams define brand guidelines, check text, images and PDFs against them, and get explained findings with suggested fixes. AI advises, people decide.
 
-`Java 21` `Spring Boot` `Spring Security` `JWT` `JPA` `MySQL`
+`React` `Vite` `Node.js` `Express` `Supabase` `Gemini API`
 
-[Source code](https://github.com/Parth170606/expense-tracker-api)
+[Source code](https://github.com/Parth170606/Unwind-BrandGuard) · [Live demo](https://www.project-unwind.cv)
 
 </td>
 </tr>
@@ -209,41 +209,53 @@ The platform is a non-medical wellness companion, not a diagnostic or treatment 
 </details>
 
 <details>
-<summary><strong>02 — Unwind AI / model workflow</strong></summary>
-
-<br/>
-
-```mermaid
-flowchart TD
-    DATA["Conversation dataset"] --> PREP["Prepare and tokenize"]
-    BASE["Qwen3-1.7B base model"] --> ADAPT["LoRA / PEFT adaptation"]
-    PREP --> TRAIN["Fine-tuning"]
-    ADAPT --> TRAIN
-    TRAIN --> WEIGHTS["Adapter weights"]
-    BASE --> LOAD["Load base + adapter"]
-    WEIGHTS --> LOAD
-    LOAD --> SERVE["FastAPI inference"]
-```
-
-This is an experimental model project. It is not a clinically validated system and should not be treated as a substitute for professional mental-health care.
-
-</details>
-
-<details>
-<summary><strong>03 — Expense Tracker API / backend flow</strong></summary>
+<summary><strong>02 — Unwind OFA / identity and vault</strong></summary>
 
 <br/>
 
 ```mermaid
 flowchart LR
-    REQUEST["Client request"] --> AUTH["Spring Security / JWT"]
-    AUTH --> CONTROLLER["REST controller"]
-    CONTROLLER --> SERVICE["Service layer"]
-    SERVICE --> REPOSITORY["Spring Data JPA"]
-    REPOSITORY --> DATABASE[("MySQL")]
+    PERSON["Person"] --> WEB["Next.js web app"]
+    WEB <-->|"Passkey · WebAuthn"| API["Express API"]
+    API --> DB[("Supabase PostgreSQL")]
+    API --> EMAIL["Brevo"]
+    WEB --> CRYPTO["Encrypt in the browser"]
+    CRYPTO -->|"Encrypted records"| API
 ```
 
-The project is structured around authenticated API access, business logic in service classes and persistence through Spring Data JPA.
+| Area | Status | What it covers |
+|:--|:--|:--|
+| Identity | In progress | Passkey registration and sign-in, sessions, email verification |
+| Account protection | In progress | Emergency lockdown and recovery with an existing passkey |
+| Password vault | In development | Credential records encrypted before they reach the API (AES-256-GCM) |
+| Unwind Connect | Planned | Sign-in for other Unwind apps through OFA |
+
+Signing in to OFA is designed not to unlock the password vault by itself.
+
+This is a project in development and has not been independently security audited.
+
+[Repository](https://github.com/Project-Unwind/Unwind-OFA)
+
+</details>
+
+<details>
+<summary><strong>03 — Unwind BrandGuard / review flow</strong></summary>
+
+<br/>
+
+```mermaid
+flowchart LR
+    TEAM["Team"] --> CLIENT["React + Vite"]
+    CLIENT --> AUTH["Supabase Auth"]
+    CLIENT --> API["Express API"]
+    API --> AI["Google Gemini"]
+    API --> DB[("Supabase PostgreSQL + Storage")]
+    API --> EMAIL["Brevo"]
+```
+
+Content is checked against each workspace's own guidelines. Reviewers can approve, reject or request changes, and revisions are kept in version history. Row Level Security enforces workspace-level data access.
+
+[Repository](https://github.com/Parth170606/Unwind-BrandGuard)
 
 </details>
 
@@ -266,11 +278,11 @@ The repository is included as a featured project. Its specific model provider, m
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=java,python,js,html,css&theme=light" alt="Java, Python, JavaScript, HTML and CSS"/>
+<img src="https://skillicons.dev/icons?i=java,python,js,ts,html,css&theme=light" alt="Java, Python, JavaScript, TypeScript, HTML and CSS"/>
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=react,vite&theme=light" alt="React and Vite"/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite&theme=light" alt="React, Next.js and Vite"/>
 
 **Backend & data**
 
