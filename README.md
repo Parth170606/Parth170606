@@ -109,7 +109,7 @@ A team-built product bringing together self-reflection, wellness tracking, priva
 
 ### 02 — Jessica
 
-**Your Personal AI Assistant.**
+**Your Personal AI Assistant.** (In Development)
 
 A Python-powered personal AI assistant using Qwen3 1.7B through Ollama, featuring persistent memory, information retrieval, memory updates, and conversation history across sessions.
 
